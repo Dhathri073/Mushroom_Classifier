@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+env/
+venv/
+ENV/
+
+# ML models and data
+models/*.joblib
+models/*.json
+data/mushrooms.csv
+outputs/*.png
+
+# OS
+.DS_Store
+Thumbs.db
